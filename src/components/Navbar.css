@@ -1,0 +1,25 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  column-gap: 20px;
+}
+.link {
+  font-size: 26px;
+  color: grey;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.link:hover {
+  color: black;
+}
+.active {
+  color: blue;
+  font-weight: 900;
+  border-bottom: 2px solid blue;
+}
